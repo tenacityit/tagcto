@@ -13,6 +13,6 @@ Hosted via GitHub Pages from this repo (`main` branch, root). `CNAME` file point
 
 Until that DNS is updated, the page is live at `https://tenacityit.github.io/tagcto/`.
 
-## Still needed
+## Form
 
-- Replace `YOUR_FORM_ID` in the Formspree form action (`index.html`) with a real Formspree form ID.
+Formspree endpoint `xyegjbea` (project "TAGCTO.COM for sale", form "Domain Offer"), sends to pablo@tenacity.it.
